@@ -6,7 +6,7 @@ Notes on blucon branch:
 
 Next steps for POC:
 * add states and check it
-* decode blocks, see nfc code (nfcreaderx) into xdrip, xdrip is able to decode the Libre blocks, so no needs to rewrite the fonctions 
+* decode blocks, see nfc code (com.eveningoutpost.dexdrip.NFCReaderX) into xdrip, xdrip is able to decode the Libre blocks, so no needs to rewrite the fonctions 
 * request correct blocks depending on answers
 
 
