@@ -12,8 +12,8 @@ Next steps for POC:
 * why value * 1000?: because dex doesnt support double value so converting it into int
 * stop xdrip trying to connect to blucon? => Disable timer, how? Maybe not needed....
 
-* Issues:
-** Second bg read after 5min gives a NACK
+***** Issues:
+* Second bg read after 5min gives a NACK
 
 ```
 09-02 22:01:19.985 10600-10622/com.eveningoutpost.dexdrip I/DexCollectionService: BlueCon data: cb010000
@@ -46,10 +46,10 @@ Next steps for POC:
 09-02 22:01:31.910 10600-11055/com.eveningoutpost.dexdrip E/DexCollectionService: *******************************COMMAND NOT FOUND!!!!!!!!!!-> 8b1a020014
 ```
 
-** PatchInfo answer is not used
-** Sensor age is not found
-** Unknow cmd:  010d0a00 010d0b00
-** Unknow answer: cb020000
+* PatchInfo answer is not used
+* Sensor age is not found
+* Unknown cmds:  010d0a00 010d0b00
+* Unknown answer: cb020000
 ```
 09-02 22:52:34.890 31389-31417/com.eveningoutpost.dexdrip I/DexCollectionService: Send sleep cmd
 09-02 22:52:34.890 31389-31417/com.eveningoutpost.dexdrip I/DexCollectionService: sendBtMessage: entered
