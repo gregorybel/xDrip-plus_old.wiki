@@ -11,6 +11,7 @@ Next steps for POC:
 * display value: ok
 * why value * 1000?: because dex doesnt support double value so converting it into int
 * stop xdrip trying to connect to blucon? => Disable timer, how? Maybe not needed....
+* search for block in FRAM for block getPatchInfo
 
 ***** Issues:
 * Second bg read after 5min gives a NACK
