@@ -9,8 +9,8 @@ Next steps for POC:
 * decode blocks: ok
 * request correct blocks depending on answers: ok
 * display value: ok
-* why value * 1000?
-* stop xdrip trying to connect to blucon?
+* why value * 1000?: because dex doesnt support double value so converting it into int
+* stop xdrip trying to connect to blucon? => Disable timer, how?
 
 
 Next steps for correct implementations:
