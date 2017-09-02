@@ -74,7 +74,7 @@ Next steps for POC:
 09-02 22:52:35.190 31389-31413/com.eveningoutpost.dexdrip E/DexCollectionService: *******************************COMMAND NOT FOUND!!!!!!!!!!-> cb020000
 09-02 22:52:35.200 31389-31413/com.eveningoutpost.dexdrip E/DexCollectionService: Nothing to send!
 ```
-
+----------> might be an indication for low or dead battery!
 
 Next steps for correct implementations:
 * create a real "blucon" devices and use blucon parameters (UUID)
