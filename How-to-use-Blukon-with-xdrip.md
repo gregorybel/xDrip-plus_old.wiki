@@ -25,7 +25,7 @@ xdrip Bluetooth optimisations (`Less Common Settings -> Bluetooth settings`) sel
 
 Plugins (`Less Common Settings -> Advanced Calibration`)
 * Enable datricsae (under Calibration plugin)
-* Or Non-fixed Libre slopes
+* and if you want [EXPERIMETAL] Non-fixed Libre slopes
 
 
 Credits to: @StoneISStephan and @gregorybel
