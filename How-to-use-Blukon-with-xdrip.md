@@ -13,7 +13,7 @@ To do:
 * Press reset on blucon
 * In the top left "burger" menu, open Bluetooth Scan and Scan for BLU00XXX device
 * Once found select it and enter PIN (PIN can be found on the side of the Blucon device)
-* xDrip+ should ask to start sensor, if not select Start Sensor from top left "burger" menu
+* xDrip+ should ask to start sensor, if not select Start Sensor from top left "burger" menu. Select the time/date you attached the sensor when asked.
 * Your Blucon should now be linked with your phone, you will now need to wait between 10 and 15 minutes.
 * After 2 BG readings from Blucon, xDrip+ will ask you to enter a calibrated value (blood prick).
 * Enter this now.
