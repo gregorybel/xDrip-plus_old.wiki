@@ -1,7 +1,19 @@
-1. Get stable
-2. Use sensor status
-3. Get battery information
-4. Store and display 3 last sensor serial numbers
-5. Remove all text mentions to limitter
-6. Get history last 15min
-7. Get history last 8 hours
+Next:
+* Get stable
+* Use sensor status
+* Get battery information
+
+
+Near future:
+* Store and display 3 last sensor serial numbers
+* Backfilling trand data (last 3 values)
+* Make it possible for a Smartwatch to be the collector (but only when phone's BT stack fails as this will most likely drain the already limited battery life of a Smartwatch)
+
+
+Late future:
+* Remove all text mentions to limitter 
+* Backfilling last 8 hours
+
+
+Requests:
+* We should also work on getting the blucon to sleep more. That is reduce the time needed to be awake. Currently the blucon is awake for up to 10 seonds every five minute
