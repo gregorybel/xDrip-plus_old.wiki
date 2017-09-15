@@ -21,3 +21,5 @@ Danach sollte man unter "Bluetooth optimization" noch folgende Einstellung ausw�
 
 Dann kann man noch die Einstellung der Kalibrierung ändern bei Bedarf
 
+
+Danke an Henrike Hilbig für die übersetztung. 
