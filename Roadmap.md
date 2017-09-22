@@ -1,13 +1,13 @@
 Next:
-* Get stable
-* Use sensor status
-* Get battery information
+* ~~Get stable~~
+* ~~Use sensor status~~
+* ~~Get battery information~~
 
 
 Near future:
 * Store and display 3 last sensor serial numbers
-* Backfilling trend data (last 3 values)
-* Make it possible for a Smartwatch to be the collector (but only when phone's BT stack fails as this will most likely drain the already limited battery life of a Smartwatch)
+* ~~Backfilling trend data (last 3 values)~~
+* ~~Make it possible for a Smartwatch to be the collector (but only when phone's BT stack fails as this will most likely drain the already limited battery life of a Smartwatch)~~
 
 
 Late future:
