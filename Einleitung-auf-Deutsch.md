@@ -21,5 +21,9 @@ Danach sollte man unter "Bluetooth optimization" noch folgende Einstellung ausw�
 
 Dann kann man noch die Einstellung der Kalibrierung ändern bei Bedarf
 
-
 Danke an Henrike Hilbig für die übersetztung. 
+
+Zur Batterie:
+* Am besten zusammen mit der Sensor wechseln 
+* Wenn Low Batterie steht dann bitte sogar schnell wie möglich Battery wechseln und sich nicht so an der Anzeige verlassen
+
