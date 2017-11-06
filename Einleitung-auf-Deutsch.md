@@ -19,6 +19,8 @@ Wenn die ersten zwei werte vom blucon gesendet wurden, fragt die App nach zwei B
 
 Danach sollte man unter "Bluetooth optimization" noch folgende Einstellung auswählen: Bluetooth ON und Bluetooth watchdog 
 
+WICHTIG: `Less Common Settings` `Agressiv serive restarts` muss deaktiviert werden
+
 Dann kann man noch die Einstellung der Kalibrierung ändern bei Bedarf
 
 Danke an Henrike Hilbig für die übersetztung. 
