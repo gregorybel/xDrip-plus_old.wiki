@@ -22,6 +22,8 @@ xdrip Bluetooth optimisations (`Less Common Settings -> Bluetooth settings`) sel
 * Turn Bluetooth ON
 * Bluetooth watchdog
 
+Important setting `Less Common Settings`: 
+* Make sure `Agressiv serive restarts` is disabled
 
 Plugins (`Less Common Settings -> Advanced Calibration`)
 * Enable datricsae (under Calibration plugin)
