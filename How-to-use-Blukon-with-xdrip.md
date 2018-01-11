@@ -29,6 +29,9 @@ Plugins (`Less Common Settings -> Advanced Calibration`)
 * Enable datricsae (under Calibration plugin)
 * and if you want [EXPERIMETAL] Non-fixed Libre slopes
 
+Alarms:
+* Set a 6min "Missed redading Alarm"
+
 Regarding battery: 
 * best is simply to exchange it together with the sensor 
 * Low battery will be detected and we suggest then changing it as soon as possible. Detection is still not perfect
