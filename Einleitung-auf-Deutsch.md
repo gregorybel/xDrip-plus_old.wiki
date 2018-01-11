@@ -21,6 +21,9 @@ Danach sollte man unter "Bluetooth optimization" noch folgende Einstellung ausw�
 
 WICHTIG: `Less Common Settings` `Agressive servive restarts` muss deaktiviert werden
 
+Alarms:
+* 6min "Missed Reading Alarm" setzen
+
 Dann kann man noch die Einstellung der Kalibrierung ändern bei Bedarf
 
 Danke an Henrike Hilbig für die übersetztung. 
