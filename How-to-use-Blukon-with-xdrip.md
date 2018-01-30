@@ -4,7 +4,7 @@ Required:
 * Blucon placed on top of Libre Sensor
 
 To do:
-* Unpair Blucon from Android via Settings
+* Unpair Blucon (from any devices where you could have already paired your Blukon with) via Settings
 `-> Connected Devices -> Bluetooth -> BLU00XXX -> Forget`
 * Download and install latest version from https://github.com/NightscoutFoundation/xDrip/releases
 * Install xDrip+ and Open App
