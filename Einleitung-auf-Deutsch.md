@@ -19,7 +19,7 @@ Wenn die ersten zwei werte vom blucon gesendet wurden, fragt die App nach zwei B
 
 Danach sollte man unter "Bluetooth optimization" noch folgende Einstellung auswählen: Bluetooth ON und Bluetooth watchdog 
 
-WICHTIG: `Less Common Settings` `Agressive servive restarts` muss deaktiviert werden
+WICHTIG: `Less Common Settings` `Agressive servive restarts` muss aktiviert werden
 
 Alarms:
 * 6min "Missed Reading Alarm" setzen
