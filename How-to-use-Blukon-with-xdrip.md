@@ -23,14 +23,14 @@ xdrip Bluetooth optimisations (`Less Common Settings -> Bluetooth settings`) sel
 * Bluetooth watchdog
 
 Important setting `Less Common Settings`: 
-* Make sure `Agressive servive restarts` is disabled
+* Make sure `Agressive servive restarts` is enabled
 
 Plugins (`Less Common Settings -> Advanced Calibration`)
 * Enable datricsae (under Calibration plugin)
 * and if you want [EXPERIMETAL] Non-fixed Libre slopes
 
 Alarms:
-* Set a 6min "Missed redading Alarm"
+* Set a 6min "Missed reading Alarm"
 
 Regarding battery: 
 * best is simply to exchange it together with the sensor 
