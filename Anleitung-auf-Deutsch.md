@@ -21,7 +21,7 @@ Danach sollte man unter "Bluetooth optimization" noch folgende Einstellung ausw√
 * Bluetooth ON
 * Bluetooth watchdog
 
-WICHTIG: `Less Common Settings` `Agressive servive restarts` muss aktiviert werden
+WICHTIG: `Less Common Settings` `Aggressive service restarts` muss aktiviert werden
 
 Alarms:
 * 6min "Missed Reading Alarm" setzen
